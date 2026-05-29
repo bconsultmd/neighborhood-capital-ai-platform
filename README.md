@@ -1,4 +1,4 @@
-# Neighborhood Capital AI Platform Lab
+# Community Development and Infrastructure Projects Lab
 
 ![Status](https://img.shields.io/badge/Status-Active-green)
 ![Framework](https://img.shields.io/badge/Framework-GovTech-blue)
@@ -8,7 +8,7 @@
 > AI-enabled real estate and community investment intelligence for mission-driven development.
 
 ## Overview
-Neighborhood Capital AI Platform Lab is a Beyond Consultants lab for secure, community-focused technology modernization. It was built to turn complex operational, compliance, and service-delivery needs into practical patterns that teams can understand and reuse. The lab serves government agencies, healthcare facilities, commercial organizations, GovTech partners, and community-focused operators working where technology reliability matters. It reflects Beyond Consultants' belief that digital infrastructure should protect people, support missions, and strengthen communities.
+Community Development and Infrastructure Projects Lab is a Beyond Consultants lab for secure, community-focused technology modernization. It was built to turn complex operational, compliance, and service-delivery needs into practical patterns that teams can understand and reuse. The lab serves government agencies, healthcare facilities, commercial organizations, GovTech partners, and community-focused operators working where technology reliability matters. It reflects Beyond Consultants' belief that digital infrastructure should protect people, support missions, and strengthen communities.
 
 ## GovTech Application
 - Supports community development, housing analysis, and acquisition pipeline management.
@@ -46,10 +46,10 @@ Neighborhood investment decisions shape the future of families and communities. 
 - [Sentinel AI Operations Lab](https://github.com/bconsultmd/sentinel-ai-operations)
 - [Beyond Consultants AI Crew Lab](https://github.com/bconsultmd/beyond-consultants-ai-crew)
 - [Groundwork Real Estate AI Lab](https://github.com/bconsultmd/groundwork-real-estate-ai)
-- [CI² Community Infrastructure Lab](https://github.com/bconsultmd/ci-squared-community-infrastructure)
+- [Community development and infrastructure projects Community Infrastructure Lab](https://github.com/bconsultmd/ci-squared-community-infrastructure)
 - [Automated Security Compliance Lab](https://github.com/bconsultmd/automated-security-compliance)
 - [Secure Contact Center Modernization Lab](https://github.com/bconsultmd/secure-contact-center-modernization)
-- [Neighborhood Capital AI Platform Lab](https://github.com/bconsultmd/neighborhood-capital-ai-platform)
+- [Community Development and Infrastructure Projects Lab](https://github.com/bconsultmd/neighborhood-capital-ai-platform)
 - [GovTech Mission Control Template Lab](https://github.com/bconsultmd/govtech-mission-control-template)
 
 ## Work With Us
